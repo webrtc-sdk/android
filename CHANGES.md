@@ -1,6 +1,12 @@
 # Changelog
 
 --------------------------------------------
+[150.7871.10] - 2026.12.04
+
+* Upgrade to WebRTC-SDK M150.7871.10
+
+Corresponds to https://github.com/webrtc-sdk/webrtc/commit/45da21b2e48019b9b7c4ef158e73aad7cfb7793e
+
 [150.7871.09] - 2026.11.26
 
 * Upgrade to WebRTC-SDK M150.7871.09
